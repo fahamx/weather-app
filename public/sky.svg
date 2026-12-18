@@ -1,0 +1,106 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 380" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#678ed5"/><stop offset=".45" stop-color="#ffc5ad"/><stop offset=".7" stop-color="#ffdcad"/><stop offset="1" stop-color="#5275ac"/></linearGradient>
+<linearGradient id="shade"><stop stop-color="#10284d"/><stop offset=".64" stop-color="#132957" stop-opacity="0"/></linearGradient>
+<path id="pine" d="M0 0l-5 19 3-1-7 14 5-2-9 16 10-2v7h6v-7l10 2-9-16 5 2-7-14 3 1z"/>
+</defs>
+<path fill="url(#sky)" d="M0 0h1100v380H0z"/>
+<circle cx="826" cy="147" r="70" fill="#fff5cc"/>
+<path fill="#a684a3" d="M0 251V91l510 78 54-38 68 57 27-13 71 32 33-11 68 28 93-60 19 3 157-96v180z"/>
+<path fill="#666796" d="M0 250V80l356-24 119 96 24-4 59 35 23-7 82 31 42 4 84 39zm830 0 115-56 30-4 125-86v146z"/>
+<path fill="#374f80" d="M0 254V82l410 67 100 50 76 9 148 46zm894 0 206-89v89z"/>
+<path fill="#ffe7bb" opacity=".7" d="M687 260h254l-165 5zm58 14h145l-98 5zm38 14h80l-56 3zm-31 14h122l-91 3z"/>
+<g fill="#172f55"><path d="M0 380V160l600 107 153 49 110 33 237-120v151z"/>
+<use href="#pine" transform="translate(460 150.98) scale(1.1800000000000002)"/>
+<use href="#pine" transform="translate(467.4 141.0537876389639) scale(1.4711866445690016)"/>
+<use href="#pine" transform="translate(474.8 133.93010086062728) scale(1.6986795258948344)"/>
+<use href="#pine" transform="translate(482.2 131.49323388173423) scale(1.8196537754151314)"/>
+<use href="#pine" transform="translate(489.6 134.71896435812818) scale(1.81193262822436)"/>
+<use href="#pine" transform="translate(497 143.51800571330847) scale(1.677545324697534)"/>
+<use href="#pine" transform="translate(504.4 156.77973449272602) scale(1.4417333069834992)"/>
+<use href="#pine" transform="translate(511.8 172.60306366465403) scale(1.1477030985305907)"/>
+<use href="#pine" transform="translate(519.2 188.66704443792693) scale(0.8482035355016607)"/>
+<use href="#pine" transform="translate(526.6 202.66913462570707) scale(0.5955651221430218)"/>
+<use href="#pine" transform="translate(534 212.7484068663003) scale(0.4320816621295387)"/>
+<use href="#pine" transform="translate(541.4 217.81591477972609) scale(0.38250193682440675)"/>
+<use href="#pine" transform="translate(548.8 217.73367480224823) scale(0.4499619363125397)"/>
+<use href="#pine" transform="translate(556.2 213.31331440625607) scale(0.6160155816759986)"/>
+<use href="#pine" transform="translate(563.6 206.1396150749619) scale(0.8446451119326837)"/>
+<use href="#pine" transform="translate(571 198.25646677169638) scale(1.0893984824614458)"/>
+<use href="#pine" transform="translate(578.4 191.77719602670427) scale(1.30224554484763)"/>
+<use href="#pine" transform="translate(585.8 188.49349655135742) scale(1.4424659874691492)"/>
+<use href="#pine" transform="translate(593.2 189.55532945022065) scale(1.4839243306768033)"/>
+<use href="#pine" transform="translate(600.6 195.27890679593008) scale(1.4194339364561352)"/>
+<use href="#pine" transform="translate(608 205.11444280023667) scale(1.2614899363582577)"/>
+<use href="#pine" transform="translate(615.4 217.77477669812635) scale(1.0393459841334913)"/>
+<use href="#pine" transform="translate(622.8 231.49608757374378) scale(0.7930889187785505)"/>
+<use href="#pine" transform="translate(630.2 244.37828492544656) scale(0.5659026153307601)"/>
+<use href="#pine" transform="translate(637.6 254.73949425369196) scale(0.3960114942342736)"/>
+<use href="#pine" transform="translate(645 261.41850799119163) scale(0.3098066365638264)"/>
+<use href="#pine" transform="translate(652.4 263.9708589561004) scale(0.31738956917953526)"/>
+<use href="#pine" transform="translate(659.8 262.7257154840851) scale(0.411279193543521)"/>
+<use href="#pine" transform="translate(667.2 258.6977643271204) scale(0.5684144471109001)"/>
+<use href="#pine" transform="translate(674.6 253.37542465108152) scale(0.7549676215663289)"/>
+<use href="#pine" transform="translate(682 248.42903141110014) scale(0.9329765588386335)"/>
+<use href="#pine" transform="translate(689.4 245.3960225967021) scale(1.0674994864385883)"/>
+<use href="#pine" transform="translate(696.8 245.4024450681017) scale(1.1329444302704144)"/>
+<use href="#pine" transform="translate(704.2 248.97120172887344) scale(1.1174272334346955)"/>
+<use href="#pine" transform="translate(711.6 255.94944608812415) scale(1.0244216798153603)"/>
+<use href="#pine" transform="translate(719 265.5640867293706) scale(0.8714980288779405)"/>
+<use href="#pine" transform="translate(726.4000000000001 276.59009040940646) scale(0.6864979452407638)"/>
+<use href="#pine" transform="translate(733.8 287.5957653213545) scale(0.5019598790601238)"/>
+<use href="#pine" transform="translate(741.2 297.21619252064943) scale(0.3489047154397863)"/>
+<use href="#pine" transform="translate(748.6 304.40263373064323) scale(0.2511674152126534)"/>
+<use href="#pine" transform="translate(756 308.6023496664831) scale(0.22131023485265594)"/>
+<use href="#pine" transform="translate(763.4000000000001 309.83819219926477) scale(0.2588138136530748)"/>
+<use href="#pine" transform="translate(770.8 308.6774435927217) scale(0.35078537289268724)"/>
+<use href="#pine" transform="translate(778.2 306.10065592270564) scale(0.4749396381203262)"/>
+<use href="#pine" transform="translate(785.6 303.2996104324924) scale(0.6041906719888098)"/>
+<use href="#pine" transform="translate(793 301.4455968499559) scale(0.711918253410093)"/>
+<use href="#pine" transform="translate(800.4000000000001 301.4729629856523) scale(0.7768872048715392)"/>
+<use href="#pine" transform="translate(807.8 303.91793380561097) scale(0.7869105953270225)"/>
+<use href="#pine" transform="translate(815.2 308.84035637253095) scale(0.7406282642606599)"/>
+<use href="#pine" transform="translate(822.6 315.8389682626178) scale(0.6471598122132322)"/>
+<use href="#pine" transform="translate(830 324.1524862703026) scale(0.5238071302203958)"/>
+<use href="#pine" transform="translate(837.4000000000001 332.8228400743254) scale(0.39234454376533107)"/>
+<use href="#pine" transform="translate(844.8 340.8862045674796) scale(0.27467716892091837)"/>
+<use href="#pine" transform="translate(852.2 345.6532145756743) scale(0.19292694146194728)"/>
+<use href="#pine" transform="translate(859.6 344.21662297006486) scale(0.1599858415894345)"/>
+<use href="#pine" transform="translate(867 340.7185570893954) scale(0.1738964297864686)"/>
+<use href="#pine" transform="translate(874.4000000000001 335.0049932522303) scale(0.23815924426749352)"/>
+<use href="#pine" transform="translate(881.8 327.34997284093123) scale(0.3465460717970174)"/>
+<use href="#pine" transform="translate(889.2 318.4287204397922) scale(0.4837108990956315)"/>
+<use href="#pine" transform="translate(896.6 309.20876161806376) scale(0.6276645086803687)"/>
+<use href="#pine" transform="translate(904 300.77621379580467) scale(0.7537224137317122)"/>
+<use href="#pine" transform="translate(911.4000000000001 294.1284078739925) scale(0.8392180028638059)"/>
+<use href="#pine" transform="translate(918.8 289.97239961707174) scale(0.868081826884733)"/>
+<use href="#pine" transform="translate(926.2 288.5697915301255) scale(0.8343683743153301)"/>
+<use href="#pine" transform="translate(933.6 289.6610873329126) scale(0.7439752878883491)"/>
+<use href="#pine" transform="translate(941 292.4886203272974) scale(0.6141222652886961)"/>
+<use href="#pine" transform="translate(948.4000000000001 295.91845876380756) scale(0.4705804826407364)"/>
+<use href="#pine" transform="translate(955.8 298.6421182607386) scale(0.34308822134685024)"/>
+<use href="#pine" transform="translate(963.2 299.42225822452576) scale(0.2597668585335054)"/>
+<use href="#pine" transform="translate(970.6 297.3362367165822) scale(0.2415855291685855)"/>
+<use href="#pine" transform="translate(978 291.96975334376543) scale(0.29796015127805825)"/>
+<use href="#pine" transform="translate(985.4 283.5205048474585) scale(0.42439761710321666)"/>
+<use href="#pine" transform="translate(992.8000000000001 272.7876745092193) scale(0.6027346702450154)"/>
+<use href="#pine" transform="translate(1000.2 261.04437257148953) scale(0.8040369870116013)"/>
+<use href="#pine" transform="translate(1007.6 249.81286834176046) scale(0.9937075376872625)"/>
+<use href="#pine" transform="translate(1015 240.58220359919116) scale(1.137904463654746)"/>
+<use href="#pine" transform="translate(1022.4 234.52057082216112) scale(1.210077935859975)"/>
+<use href="#pine" transform="translate(1029.8000000000002 232.2379164070192) scale(1.1963655362041068)"/>
+<use href="#pine" transform="translate(1037.2 233.64662881649966) scale(1.098758435988643)"/>
+<use href="#pine" transform="translate(1044.6 237.95098725571938) scale(0.9353411987336518)"/>
+<use href="#pine" transform="translate(1052 243.77227906789452) scale(0.7374482030023981)"/>
+<use href="#pine" transform="translate(1059.4 249.39053066917282) scale(0.5441697575187985)"/>
+<use href="#pine" transform="translate(1066.8000000000002 253.060600870797) scale(0.39516816202733884)"/>
+<use href="#pine" transform="translate(1074.2 253.34454862220932) scale(0.3231238949497887)"/>
+<use href="#pine" transform="translate(1081.6 249.39702456126008) scale(0.34724944178954437)"/>
+<use href="#pine" transform="translate(1089 241.14730092279376) scale(0.4691522517546861)"/>
+<use href="#pine" transform="translate(1096.4 229.33951537277747) scale(0.6719201051641481)"/>
+<use href="#pine" transform="translate(1103.8000000000002 215.41865342641546) scale(0.9227124221269191)"/>
+<use href="#pine" transform="translate(1111.2 201.2789828014768) scale(1.1784776636027996)"/>
+<use href="#pine" transform="translate(1118.6 188.91856099628393) scale(1.3938054319026385)"/>
+</g>
+<path fill="url(#shade)" d="M0 0h1100v380H0z"/>
+</svg>

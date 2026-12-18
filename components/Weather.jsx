@@ -1,63 +1,66 @@
-import { data } from "autoprefixer";
-import React, { useEffect, useState } from "react";
+﻿import { useEffect, useState } from "react";
+import { CloudSun, Search, ArrowRight } from "lucide-react";
+import { forecast } from "./forecast.mjs";
 import WeatherInfo from "./WeatherInfo";
 
-function Weather() {
-  const key = process.env.NEXT_PUBLIC_KEY;
-  const [weather, setWeather] = useState([]);
-  const [desc, setDesc] = useState([]);
-  const [search, setSearch] = useState("");
-
-  const SearchWeather = async (cityName) => {
-    try {
-      const response = await fetch(
-        `https://api.openweathermap.org/data/2.5/weather?q=${cityName}&units=metric&APPID=${key}`
-      );
-      const data = await response.json();
-      console.log(data);
-      setWeather(data);
-      setDesc(data.weather);
-    } catch (err) {
-      console.log(err);
-    }
-  };
+export default function Weather() {
+  const [request, setRequest] = useState({ city: "Dhaka" });
+  const [data, setData] = useState(null);
+  const [error, setError] = useState("");
+  const [loading, setLoading] = useState(true);
+  const [imperial, setImperial] = useState(false);
 
   useEffect(() => {
-    SearchWeather("Dhaka");
-  }, []);
+    const controller = new AbortController();
+    const timeout = setTimeout(() => {
+      controller.abort();
+      setLoading(false);
+      setError("Search timed out. Please try again.");
+    }, 15000);
+    setLoading(true);
+    setError("");
+    forecast(request.city, controller.signal)
+      .then(result => {
+        if (!controller.signal.aborted) setData(result);
+      })
+      .catch(err => {
+        if (!controller.signal.aborted) setError(err instanceof TypeError ?
+          "Couldn’t connect. Check your connection and retry." : err.message);
+      })
+      .finally(() => {
+        clearTimeout(timeout);
+        if (!controller.signal.aborted) setLoading(false);
+      });
+    return () => {
+      clearTimeout(timeout);
+      controller.abort();
+    };
+  }, [request]);
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    SearchWeather(search);
-  };
+  function submit(event) {
+    event.preventDefault();
+    const city = event.currentTarget.city.value.trim();
+    if (city) setRequest({ city });
+  }
 
-  return (
-    <div className="flex flex-col">
-      <div className="flex justify-center ">
-        <div className="mb-3 mt-10 w-1/3">
-          <input
-            type="search"
-            className="form-control px-3 py-1.5 text-base font-normal text-gray-700 bg-white bg-clip-padding block w-full border border-solid border-gray-300 rounded focus:text-gray-700 focus:bg-white focus:border-blue-600 focus:outline-none"
-            placeholder="Enter City"
-            value={search}
-            onChange={(e) => {
-              setSearch(e.target.value);
-            }}
-          />
-          <div className="flex space-x-2 justify-center p-5">
-            <button
-              type="button"
-              className="inline-block px-6 py-2.5 bg-orange-800 text-white font-medium text-xs leading-tight uppercase rounded shadow-md hover:bg-blue-900 hover:shadow-lg focus:bg-orange-800 focus:shadow-lg focus:outline-none focus:ring-0 active:bg-orange-800 active:shadow-lg transition duration-150 ease-in-out"
-              onClick={handleSubmit}
-            >
-              Submit
-            </button>
-          </div>
-        </div>
+  return <main>
+    <header>
+      <strong><CloudSun size={33} color="#245fba"/>Next Weather</strong>
+      <form onSubmit={submit}>
+        <Search size={19}/>
+        <input aria-label="City" name="city" type="search" required pattern=".*\S.*" placeholder="Search for a city" />
+        <button aria-label="Search"><ArrowRight size={19}/></button>
+      </form>
+      <div className="units">
+        {["°C","°F"].map((unit,i) => <button key={unit} aria-pressed={imperial === Boolean(i)}
+          onClick={() => setImperial(Boolean(i))}>{unit}</button>)}
       </div>
-      <WeatherInfo weather={weather} desc={desc} />
+    </header>
+    <div role="status">
+      {loading && <p>Getting weather for {request.city}…</p>}
+      {error && <p>{error} <button onClick={() => setRequest({...request})}>Retry</button></p>}
     </div>
-  );
+    {data && <WeatherInfo data={data} imperial={imperial}/>}
+    <footer>Weather data by <a href="https://open-meteo.com/">Open-Meteo</a></footer>
+  </main>;
 }
-
-export default Weather;
