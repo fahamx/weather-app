@@ -1,6 +1,6 @@
 ﻿import { useEffect, useState } from "react";
-import { CloudSun, Search, ArrowRight } from "lucide-react";
-import { forecast } from "./forecast.mjs";
+import { CloudSun, Search, ArrowRight, LocateFixed } from "lucide-react";
+import { forecast, currentLocation } from "./forecast.mjs";
 import WeatherInfo from "./WeatherInfo";
 
 export default function Weather() {
@@ -15,11 +15,16 @@ export default function Weather() {
     const timeout = setTimeout(() => {
       controller.abort();
       setLoading(false);
-      setError("Search timed out. Please try again.");
-    }, 15000);
+      setError("Request timed out. Please try again.");
+    }, request.locate ? 30000 : 15000);
     setLoading(true);
     setError("");
-    forecast(request.city, controller.signal)
+    async function load() {
+      const target = request.locate ? await currentLocation(navigator.geolocation) : request.city;
+      controller.signal.throwIfAborted();
+      return forecast(target, controller.signal);
+    }
+    load()
       .then(result => {
         if (!controller.signal.aborted) setData(result);
       })
@@ -51,13 +56,17 @@ export default function Weather() {
         <input aria-label="City" name="city" type="search" required pattern=".*\S.*" placeholder="Search for a city" />
         <button aria-label="Search"><ArrowRight size={19}/></button>
       </form>
+      <button type="button" className="locate" disabled={loading && request.locate}
+        onClick={() => setRequest({ locate: true })}>
+        <LocateFixed size={19}/>Use my location
+      </button>
       <div className="units">
         {["°C","°F"].map((unit,i) => <button key={unit} aria-pressed={imperial === Boolean(i)}
           onClick={() => setImperial(Boolean(i))}>{unit}</button>)}
       </div>
     </header>
     <div role="status">
-      {loading && <p>Getting weather for {request.city}…</p>}
+      {loading && <p>Getting weather for {request.locate ? "your location" : request.city}…</p>}
       {error && <p>{error} <button onClick={() => setRequest({...request})}>Retry</button></p>}
     </div>
     {data && <WeatherInfo data={data} imperial={imperial}/>}
