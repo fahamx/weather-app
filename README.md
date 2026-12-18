@@ -4,7 +4,7 @@ A responsive Next.js weather dashboard. Search by city, switch between Â°C and Â
 
 ## Run locally
 
-Use Node.js 22 or 24 and npm.
+Use Node.js 26.x and npm.
 
 ~~~sh
 npm ci
